@@ -1,0 +1,33 @@
+[
+   {
+       "id": 1,
+       "nombre": "Juan",
+       "edad": 30,
+       "email": "juan@example.com",
+       "especialidad": {
+            "nombre": "Desarrollador Web",
+            "nivel": "Senior"
+        }
+    },
+    {
+        "id": 2,
+        "nombre": "Pedro",
+        "edad": 30,
+        "email": "juan@example.com",
+        "especialidad": {
+            "nombre": "Desarrollador Web",
+            "nivel": "Senior"
+        }
+    },
+    {
+        "id": 3,
+        "nombre": "Fulano",
+        "edad": 30,
+        "email": "juan@example.com",
+        "especialidad": {
+            "nombre": "Desarrollador Web",
+            "nivel": "Senior"
+        }
+    }
+]
+
